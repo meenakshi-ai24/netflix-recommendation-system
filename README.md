@@ -6,14 +6,15 @@ recommendation approach using Python and Jupyter Notebook.
 - Python
 - Pandas
 - NumPy
-- Matplotlib / Seaborn
+- Matplotlib 
+- Seaborn
 - Jupyter Notebook
 
 ## Dataset
 mymoviedb (public movie metadata used for educational purposes)
 
 ## Project Type
-Data Analysis / Beginner Recommendation System
+Data Analysis and Beginner Recommendation System
 
 ## Learning Source
 This project was created for learning purposes during industrial training
